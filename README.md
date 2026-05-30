@@ -1,6 +1,6 @@
 # 🛡️ AI-Powered Fraud Detection System
 
-> A production-grade machine learning system detecting **Authorised Push Payment fraud**, **synthetic identity fraud**, and **cross-bank money mule networks** — deployed on AWS with real-time streaming, explainable AI, and a federated learning simulation.
+> A production-grade machine learning system detecting **Authorised Push Payment fraud**, **synthetic identity fraud**, and **cross-bank money mule networks**  deployed on AWS with real-time streaming, explainable AI, and a federated learning simulation.
 
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.2-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
@@ -14,7 +14,7 @@
 
 ## 📌 Why This Project
 
-Financial fraud cost the global economy **$579 billion in 2025**. The UK alone lost **£600M to APP fraud** in a single year. Major banks — Monzo (£21M FCA fine), Starling (£29M FCA fine), and Revolut (€3.5M fine) — were penalised in 2024–2025 for exactly the fraud detection gaps this system addresses.
+Financial fraud cost the global economy **$579 billion in 2025**. The UK alone lost **£600M to APP fraud** in a single year. Major banks  Monzo (£21M FCA fine), Starling (£29M FCA fine), and Revolut (€3.5M fine) were penalised in 2024–2025 for exactly the fraud detection gaps this system addresses.
 
 Traditional rule-based systems have a **~30% false positive rate** and are completely blind to the three fastest-growing fraud types. This project solves all three.
 
@@ -24,7 +24,7 @@ Traditional rule-based systems have a **~30% false positive rate** and are compl
 
 | Fraud Type | Challenge | Scale |
 |---|---|---|
-| **APP Fraud** | Victim authorises the payment — looks legitimate to every existing system. Signal is in behaviour *before* the payment, not in the transaction itself. | £600M lost in UK — 2025 |
+| **APP Fraud** | Victim authorises the payment looks legitimate to every existing system. Signal is in behaviour *before* the payment, not in the transaction itself. | £600M lost in UK — 2025 |
 | **Synthetic Identity** | AI-generated fake personas combining real and fabricated credentials pass standard KYC. Operate normally for months before busting out. | 80–85% of identity fraud losses globally |
 | **Money Mule Networks** | Fraud rings spread stolen funds across accounts at multiple banks. Pattern only visible as a graph. Each bank sees only a fragment. | Invisible to single-institution systems |
 
@@ -288,22 +288,18 @@ fraud-detection-system/
 
 ## 🔗 Links
 
-- 📊 [Live Demo](#) — Streamlit dashboard with real-time fraud scoring
-- 🎥 [Walkthrough Video](#) — 5-minute system demonstration
-- 📄 [Case Study](#) — Full technical writeup with business impact
-- 💼 [LinkedIn](#) — Connect and follow the build
 
 ---
 
 ## 📬 Contact
 
-Built by **[Your Name]** — ML Engineer specialising in AI fraud detection for financial services.
+Built by ** Imad Taibi ** — ML Engineer specialising in AI fraud detection for financial services.
 
 > *"I build production-grade AI fraud detection systems for financial services — specifically targeting the APP fraud and money mule network problems that cost UK banks over £50M in FCA fines in 2024–2025."*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/your-profile)
-[![Email](https://img.shields.io/badge/Email-Get%20In%20Touch-EA4335?style=flat-square&logo=gmail)](mailto:your@email.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/your-profile)[![Email](https://img.shields.io/badge/Email-Get%20In%20Touch-EA4335?style=flat-square&logo=gmail)](mailto:your@email.com)
 
+imad.taibi2003@gmail.com
 ---
 
 *Built with Python · PyTorch · AWS · Terraform · 2026*
