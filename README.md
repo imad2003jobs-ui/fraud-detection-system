@@ -297,7 +297,7 @@ Built by ** Imad Taibi ** — ML Engineer specialising in AI fraud detection for
 
 > *"I build production-grade AI fraud detection systems for financial services — specifically targeting the APP fraud and money mule network problems that cost UK banks over £50M in FCA fines in 2024–2025."*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/your-profile)[![Email](https://img.shields.io/badge/Email-Get%20In%20Touch-EA4335?style=flat-square&logo=gmail)](mailto:your@email.com)
+https://www.linkedin.com/in/imad-taibi-a85171239/
 
 imad.taibi2003@gmail.com
 ---
